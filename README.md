@@ -502,9 +502,9 @@ The only requirement is to include a copy of the license.
 
 **Your Name**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- GitHub: [@Ezz Masre](https://github.com/ezzmasre)
+- LinkedIn: [Ezz Masre](https://linkedin.com/in/ezzmasre)
+
 
 ---
 
